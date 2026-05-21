@@ -1,0 +1,30 @@
+# Ambiente virtual
+venv/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Outputs
+outputs/
+results/
+
+# Dados grandes
+data/raw/
+data/processed/
+
+# Logs
+*.log
